@@ -36,13 +36,12 @@
 | 8 | [Inference Pipeline](#-inference-pipeline) |
 | 9 | [Model Performance Comparison](#-model-performance-comparison) |
 | 10 | [Results](#-results) |
-| 11 | [User Interface](#-user-interface) |
-| 12 | [Project Structure](#-project-structure) |
-| 13 | [Installation](#-installation) |
-| 14 | [Technologies Used](#-technologies-used) |
-| 15 | [Future Improvements](#-future-improvements) |
-| 16 | [Applications](#-applications) |
-| 17 | [Author](#-author) |
+| 11 | [Project Structure](#-project-structure) |
+| 12 | [Installation](#-installation) |
+| 13 | [Technologies Used](#-technologies-used) |
+| 14 | [Future Improvements](#-future-improvements) |
+| 15 | [Applications](#-applications) |
+| 16 | [Author](#-author) |
 
 ---
 
@@ -342,38 +341,6 @@ The system successfully demonstrates:
 
 ---
 
-## 🖥️ User Interface
-
-The project includes a web interface built with **Gradio**.
-
-```
-┌─────────────────────────────────────────┐
-│       Multimodal Product Inspector       │
-├─────────────────────────────────────────┤
-│                                         │
-│   [ 📤 Upload Product Image ]           │
-│                                         │
-│   [ 🔍 Run Inspection ]                 │
-│                                         │
-├─────────────────────────────────────────┤
-│   📋 Inspection Report:                 │
-│                                         │
-│   Product Category:  Glass Bottle       │
-│   Defect Detected:   No                 │
-│   Severity:          None               │
-│   Recommendation:    ✅ Accept          │
-│                                         │
-└─────────────────────────────────────────┘
-```
-
-**Features:**
-- 📤 Upload any product image
-- 🚀 One-click inspection run
-- 📋 Instantly generated structured report
-- 🌐 Accessible via browser
-
----
-
 ## 📂 Project Structure
 
 ```
@@ -475,9 +442,6 @@ This system can be deployed in:
 <div align="center">
 
 ### **Gunjan Bansal**
-*Machine Learning / AI Engineer*
-
-[![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge)](https://huggingface.co/Gunjan-Bansal1)
 
 </div>
 
